@@ -465,6 +465,8 @@ return [
         'class' => 'Inside a Scolier classroom',
         'teaching' => 'A guidance session with a teacher',
         'office' => 'The Scolier office in Pakuwon City, Surabaya',
+        'lobby' => 'Lobby and reception desk at Scolier',
+        'consultation' => 'Student consultation and guidance session',
     ],
 
     'footer' => [

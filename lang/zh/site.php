@@ -461,6 +461,8 @@ return [
         'class' => 'Scolier 互动式小班课堂氛围',
         'teaching' => '资深教师悉心辅导指导',
         'office' => '位于印尼泗水 Pakuwon City 的现代办公中心',
+        'lobby' => 'Scolier 前台与接待大厅',
+        'consultation' => '1对1留学咨询与学业辅导现场',
     ],
 
     'footer' => [

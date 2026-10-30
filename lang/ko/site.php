@@ -467,6 +467,8 @@ return [
         'class' => '활기찬 소수정예 어학 수업 현장',
         'teaching' => '원어민 및 전문 강사 1:1 밀착 피드백',
         'office' => '수라바야 Pakuwon City에 위치한 Scolier 센터',
+        'lobby' => 'Scolier 리셉션 및 로비 라운지',
+        'consultation' => '1:1 학생 진학 상담 및 밀착 멘토링',
     ],
 
     'footer' => [

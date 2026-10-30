@@ -466,6 +466,8 @@ return [
         'class' => 'Scolier の教室の様子',
         'teaching' => '講師によるサポートの時間',
         'office' => 'スラバヤ Pakuwon City のオフィス',
+        'lobby' => 'Scolier の受付・ロビー',
+        'consultation' => '個別カウンセリングと指導の様子',
     ],
 
     'footer' => [

@@ -467,6 +467,8 @@ return [
         'class' => 'Suasana kelas di Scolier',
         'teaching' => 'Sesi bimbingan bersama tenaga pengajar',
         'office' => 'Pejabat Scolier di Pakuwon City, Surabaya',
+        'lobby' => 'Ruang legar dan kaunter penerimaan Scolier',
+        'consultation' => 'Sesi rundingan dan bimbingan pelajar',
     ],
 
     'footer' => [

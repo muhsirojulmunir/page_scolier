@@ -168,9 +168,9 @@ return [
     | Keterangan tiap foto ada di lang/{locale}/site.php -> photos
     */
     'photos' => [
-        ['key' => 'class',    'file' => 'kelas.jpg'],
-        ['key' => 'teaching', 'file' => 'pengajar.jpg'],
-        ['key' => 'office',   'file' => 'kantor.jpg'],
+        ['key' => 'office',       'file' => 'sc1.jpg'],
+        ['key' => 'lobby',        'file' => 'sc2.jpg'],
+        ['key' => 'consultation', 'file' => 'sc3.png'],
     ],
 
 ];
