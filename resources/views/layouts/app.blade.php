@@ -10,6 +10,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1005501720"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-1005501720');
+    </script>
+
     <title>@yield('title', __('site.meta.title'))</title>
     <meta name="description" content="@yield('description', __('site.meta.description'))">
     <meta name="theme-color" content="#0d2036">
